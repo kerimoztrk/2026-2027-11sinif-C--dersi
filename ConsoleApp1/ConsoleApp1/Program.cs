@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Runtime.InteropServices;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -204,6 +205,10 @@ namespace ConsoleApp1
             //sembol = 'a';
 
             //Console.WriteLine(sembol);
+
+            //char degisken = 'k';
+
+
 
 
 
@@ -436,18 +441,18 @@ namespace ConsoleApp1
             //}
 
 
-            Console.WriteLine("Lüfen kullannııcı adını giriniz:");
-            string kullaniciadi = Console.ReadLine();
+            //Console.WriteLine("Lüfen kullannııcı adını giriniz:");
+            //string kullaniciadi = Console.ReadLine();
 
 
-            if(kullaniciadi != "admin")
-            {
-                Console.WriteLine("bu kullanoco adı kabul edilemez");
-            }
-            else
-            {
-                Console.WriteLine("kullanıcı adı kabul edildi");
-            }
+            //if(kullaniciadi != "admin")
+            //{
+            //    Console.WriteLine("bu kullanoco adı kabul edilemez");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("kullanıcı adı kabul edildi");
+            //}
 
 
             //Console.WriteLine("Sonuç: " + sonuc);
@@ -456,6 +461,244 @@ namespace ConsoleApp1
 
 
 
+
+
+            #endregion
+
+            #region Mod işlemleri
+
+            //int sayi;
+            //sayi = 10;
+            //int sonuc= sayi % 3;
+            //Console.WriteLine(sonuc);
+
+            //Console.WriteLine("Lütfen 1.sayiyi giriniz:");
+            //int sayi1 = int.Parse(Console.ReadLine());
+
+            //Console.WriteLine("Lütfen 2.sayiyi giriniz:");
+            //int sayi2 = int.Parse(Console.ReadLine());
+
+            //int sonuc1 = sayi1 % sayi2;
+
+            //Console.WriteLine("1.sayinin 2.sayiya bolumunden kalan: " + sonuc1);
+
+
+
+            //Console.WriteLine("Lüftfen bir sayı giriniz:");
+            //int sayi3 = int.Parse(Console.ReadLine());
+
+            //if(sayi3 % 2 == 0)
+            //{
+            //    Console.WriteLine("Girdiğiniz sayı çifttir");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Girdiğiniz sayı tektir");
+            //}
+
+            #endregion
+
+
+            #region char işlemleri
+            //char takim;
+            //Console.WriteLine("Lütfen Takım Seçiniz(G,B,F)");
+
+            //takim = char.Parse(Console.ReadLine());
+
+            //if (takim == 'G' || takim == 'g')
+            //{
+            //    Console.WriteLine("Galatasaray");
+            //}
+            //else if (takim == 'B' || takim == 'b')
+            //{
+            //    Console.WriteLine("Beşiktaş");
+            //}
+            //else if (takim == 'F' || takim == 'f')
+            //{
+            //    Console.WriteLine("Fenerbahçe");
+            //}
+            //else
+            //{
+            //    Console.WriteLine("Lütfen geçerli bir takım seçiniz");
+            //}
+
+            #endregion
+
+
+            #region Örnek proje  uygulaması
+
+            //Console.WriteLine("******** c# Eğiitim kampı restoranı");
+            //Console.WriteLine();
+            //Console.WriteLine("-----------------------------------");
+            //Console.WriteLine("1-Ana Yemek");
+            //Console.WriteLine("2-Çorbalar");
+            //Console.WriteLine("3-Tatlılar");
+            //Console.WriteLine("4-İçecekler");
+            //Console.WriteLine("5-Pizzalar");
+            //Console.WriteLine("-----------------------------------");
+
+
+            //String menuSecim;
+
+            //Console.WriteLine("Detaylı bilgi için bir seçenek seçin (1-5):");
+            //menuSecim = Console.ReadLine();
+
+
+            //if (menuSecim == "1")
+            //{
+            //    Console.WriteLine();
+            //    Console.WriteLine("--Ana Yemekler--");
+            //    Console.WriteLine();
+            //    Console.WriteLine("1-Karnıyarık");
+            //    Console.WriteLine("2-Dürüm");
+            //    Console.WriteLine("3-İskender");
+            //    Console.WriteLine("4-Fırında Tavuk");
+            //    Console.WriteLine("5-Köri soslu tavuk");
+            //    Console.WriteLine("--Ana Yemekler--");
+
+            //    Console.WriteLine();
+            //}
+
+            //if (menuSecim == "2") {
+            //    Console.WriteLine("-----Çorbalar-----");
+            //    Console.WriteLine();
+            //    Console.WriteLine("1-Mercimek Çorbası");
+            //    Console.WriteLine("2-Yayla Çorbası");
+            //    Console.WriteLine("3-Tarhana Çorbası");
+            //    Console.WriteLine("4-İzmir Çorbası");
+            //    Console.WriteLine("5-Kelle Paça Çorbası");
+            //    Console.WriteLine("--Çorbalar--");
+
+            //    Console.WriteLine();
+            //}
+
+
+            //if (menuSecim == "3")
+            //{
+            //    Console.WriteLine("-----Tatlılar-----");
+            //    Console.WriteLine();
+            //    Console.WriteLine("1-Sütlaç");
+            //    Console.WriteLine("2-Kazandibi");
+            //    Console.WriteLine("3-Künefe");
+            //    Console.WriteLine("4-Aşure");
+            //    Console.WriteLine("5-Revani");
+            //    Console.WriteLine("--Tatlılar--");
+            //    Console.WriteLine();
+            //}
+
+            //if (menuSecim == "4")
+            //{
+            //    Console.WriteLine("-----İçecekler-----");
+            //    Console.WriteLine();
+            //    Console.WriteLine("1-Kola");
+            //    Console.WriteLine("2-Fanta");
+            //    Console.WriteLine("3-Soda");
+            //    Console.WriteLine("4-Ayran");
+            //    Console.WriteLine("5-Su");
+            //    Console.WriteLine("--İçecekler--");
+            //    Console.WriteLine();
+            //}
+
+            //if (menuSecim == "5")
+            //{
+            //    Console.WriteLine("-----Pizzalar-----");
+            //    Console.WriteLine();
+            //    Console.WriteLine("1-Margarita");
+            //    Console.WriteLine("2-Pepperoni");
+            //    Console.WriteLine("3-Quattro Formaggi");
+            //    Console.WriteLine("4-Hawaiian");
+            //    Console.WriteLine("5-Vegetarian");
+            //    Console.WriteLine("--Pizzalar--");
+            //    Console.WriteLine();
+            //}
+            #endregion
+
+            #region Switch Case
+
+            //Console.WriteLine("Lütfen Ay girişi yapınız:");
+            //int AySayisi=int.Parse(Console.ReadLine());
+
+            //switch (AySayisi)
+            //{
+            //    case 1: Console.WriteLine("Ocak"); break;
+            //    case 2: Console.WriteLine("Şubat"); break;
+            //    case 3: Console.WriteLine("Mart"); break;
+            //    case 4: Console.WriteLine("Nisan"); break;
+            //    case 5: Console.WriteLine("Mayıs");break;
+            //    case 6: Console.WriteLine("Haziran");break;
+            //    case 7: Console.WriteLine("Temmuz");break;
+            //    case 8: Console.WriteLine("Ağustos"); break;
+            //    case 9: Console.WriteLine("Eylül"); break;
+            //    case 10: Console.WriteLine("Ekim"); break;
+            //    case 11: Console.WriteLine("Kasım"); break;
+            //    case 12: Console.WriteLine("Aralık"); break;
+            //        default: Console.WriteLine("Lütfen geçerli bir ay giriniz"); break;
+            //}
+
+
+            #endregion
+
+
+            #region switch case örnek
+
+            //int zaman = DateTime.Now.Month;
+            //Console.WriteLine(zaman);
+            //switch(zaman)
+            //{
+            //    case 1: Console.WriteLine("Ocak"); break;
+            //    case 2: Console.WriteLine("Şubat"); break;
+            //    case 3: Console.WriteLine("Mart"); break;
+            //    case 4: Console.WriteLine("Nisan"); break;
+            //    case 5: Console.WriteLine("Mayıs"); break;
+            //    case 6: Console.WriteLine("Haziran"); break;
+            //    case 7: Console.WriteLine("Temmuz"); break;
+            //    case 8: Console.WriteLine("Ağustos"); break;
+            //    case 9: Console.WriteLine("Eylül"); break;
+            //    case 10: Console.WriteLine("Ekim"); break;
+            //    case 11: Console.WriteLine("Kasım"); break;
+            //    case 12: Console.WriteLine("Aralık"); break;
+            //    default: Console.WriteLine("Lütfen geçerli bir ay giriniz"); break;
+            //}
+
+
+            int sayi1, sayi2, sonuc;
+
+            char islem;
+
+            Console.WriteLine("1.sayıyı giriniz:");
+            sayi1 = int.Parse(Console.ReadLine());
+
+            Console.WriteLine("2.sayıyı giriniz:");
+            sayi2 = int.Parse(Console.ReadLine());
+
+
+            Console.WriteLine("İşlemi giriniz (+, -, *, /):");
+            islem = char.Parse(Console.ReadLine());
+
+
+            switch (islem)
+            {
+                case'+':
+                    sonuc= sayi1 + sayi2;
+                    Console.WriteLine("Toplam:" + sonuc);
+                    break;
+
+                case '-':
+                    sonuc= sayi1 - sayi2;
+                    Console.WriteLine("Fark :"+ sonuc);
+                    break;
+
+                case '*':
+                    sonuc = sayi1 * sayi2;
+                    Console.WriteLine("Çarpım :" + sonuc);
+                    break;
+                case '/':
+                    sonuc = sayi1 / sayi2;
+                    Console.WriteLine("Bölüm :" + sonuc);
+                    break;
+
+                default: Console.WriteLine("lütfen geçerli seçim yapınıız.");break;
+            }
 
 
             #endregion
