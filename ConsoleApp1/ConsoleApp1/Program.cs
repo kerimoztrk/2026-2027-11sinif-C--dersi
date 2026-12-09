@@ -661,48 +661,241 @@ namespace ConsoleApp1
             //}
 
 
-            int sayi1, sayi2, sonuc;
+            //int sayi1, sayi2, sonuc;
 
-            char islem;
+            //char islem;
 
-            Console.WriteLine("1.sayıyı giriniz:");
-            sayi1 = int.Parse(Console.ReadLine());
+            //Console.WriteLine("1.sayıyı giriniz:");
+            //sayi1 = int.Parse(Console.ReadLine());
 
-            Console.WriteLine("2.sayıyı giriniz:");
-            sayi2 = int.Parse(Console.ReadLine());
-
-
-            Console.WriteLine("İşlemi giriniz (+, -, *, /):");
-            islem = char.Parse(Console.ReadLine());
+            //Console.WriteLine("2.sayıyı giriniz:");
+            //sayi2 = int.Parse(Console.ReadLine());
 
 
-            switch (islem)
+            //Console.WriteLine("İşlemi giriniz (+, -, *, /):");
+            //islem = char.Parse(Console.ReadLine());
+
+
+            //switch (islem)
+            //{
+            //    case'+':
+            //        sonuc= sayi1 + sayi2;
+            //        Console.WriteLine("Toplam:" + sonuc);
+            //        break;
+
+            //    case '-':
+            //        sonuc= sayi1 - sayi2;
+            //        Console.WriteLine("Fark :"+ sonuc);
+            //        break;
+
+            //    case '*':
+            //        sonuc = sayi1 * sayi2;
+            //        Console.WriteLine("Çarpım :" + sonuc);
+            //        break;
+            //    case '/':
+            //        sonuc = sayi1 / sayi2;
+            //        Console.WriteLine("Bölüm :" + sonuc);
+            //        break;
+
+            //    default: Console.WriteLine("lütfen geçerli seçim yapınıız.");break;
+            //}
+
+
+
+            //Console.WriteLine("Akşam yemeği mi Kahvaltı mı?");
+
+            //string cevap=Console.ReadLine();
+
+            //Console.WriteLine("Kaç  kişi katılacak");
+
+            //int kacKisi=Convert.ToInt32(Console.ReadLine());
+
+            //string fiyat = " ";
+
+
+            //switch (cevap)
+            //{
+            //    case "AKŞAM YEMEĞİ" when kacKisi == 1:
+            //        fiyat = "500 TL";
+            //        break;
+            //    case "AKŞAM YEMEĞİ" when kacKisi == 2:
+            //        fiyat = "1000 TL";
+            //        break;
+
+            //    case "KAHVALTI" when kacKisi == 1:
+            //        fiyat = "350 TL";
+            //        break;
+            //    case "KAHVALTI" when kacKisi == 2:
+            //        fiyat = "700 TL";
+            //        break;
+            //}
+
+
+
+
+            //Console.WriteLine("Ödenecek Tutar: " + fiyat);
+
+
+            //bool devam = true;
+
+            //while (devam)
+            //{
+            //    Console.WriteLine("\n Lütfen bir ucus sınıfı seçin : ");
+            //    Console.WriteLine("1: Ekonomi");
+            //    Console.WriteLine("2: Business");
+            //    Console.WriteLine("3: First Class");
+            //    Console.WriteLine("4: Çıkış Yap");
+
+            //    int secim=Convert.ToInt32(Console.ReadLine());
+            //    double biletFiyati = 0;
+
+
+
+            //    switch (secim)
+            //    {
+            //        case 1:
+            //            biletFiyati = 500;
+            //            Console.WriteLine($"Seçiminiz: Ekonomi. Bilet fiyatı: {biletFiyati} TL");
+            //            break;
+
+            //        case 2:
+            //            biletFiyati= 1000;
+            //            Console.WriteLine($"Seçiminiz: Business. Bilet fiyatı:{biletFiyati} TL");
+            //            break;
+
+            //        case 3:
+            //            biletFiyati = 2000;
+            //            Console.WriteLine($"Seçiminiz: First Class. Bilet fiyatınız: {biletFiyati} TL");
+            //            break;
+
+            //        case 4:
+            //            Console.WriteLine("Çıkış " +
+            //                "yapılıyor. İyi Günler");
+            //            devam = false;
+            //            break;
+
+            //        default:
+            //            Console.WriteLine("Geçersiz bir seçim yapııldı lütfen tekrar deneyin");
+            //            break;
+
+
+            //  }
+
+            //}
+
+            #endregion
+
+
+
+            #region For Döngüsü
+
+
+            // Döngüler 1+2+3+4+5+6  gibi ifadeleri yani tekrarlayan işelmleri yapmaya yarar
+
+
+            //For(x;y;z)
+
+            //x= başlangıç
+            //y=bitiş
+            //z: artış veya azalış
+
+
+            //int i;
+
+            //for(i=1;i<=5;i++)
+            //{
+            //    Console.WriteLine("c# Eğitim Kampı");
+            //}
+
+
+            //for(int i=1; i <= 20; i++)
+            //{
+            //    Console.WriteLine(i);
+            //}
+
+
+            //for(int i=3;i<=50; i += 3)
+            //{
+            //    Console.WriteLine(i);
+            //}
+
+            //Console.WriteLine("Lütfen ekrana yazılmasını istediğiniz adedi giriniz:");
+
+            //int bitisDegeri=int.Parse(Console.ReadLine());
+
+            //for (int i = 1; i <= bitisDegeri; i++)
+            //{
+            //    Console.WriteLine("Yaşasın Hayat");
+            //}
+
+            #endregion
+
+            #region For Döngüsü ile Karar Yapıları
+
+            ////1 den 100 e kadar giderken 5 in katlarını  yazan program
+            //for(int i=1; i <= 100; i++)
+            //{
+            //    if (i % 5 == 0)
+            //    {
+            //        Console.WriteLine(i);
+            //    }
+            //}
+
+
+            //int toplam = 0;
+            //Console.WriteLine("1 den kaça kadar toplamak istersiniz ?");
+            //int secim=int.Parse(Console.ReadLine());
+
+
+            //for(int i=1; i<=secim; i++)
+            //{
+            //    toplam= toplam+i;
+            //}
+            //Console.WriteLine(toplam);
+
+
+            //int ikininKatıToplami=0;
+
+            //for (int i = 1; i <= 10; i++)
+            //{
+            //    if (i % 2 == 0)
+            //    {
+            //        ikininKatıToplami = ikininKatıToplami + i;
+            //    }
+
+            //}
+            //Console.WriteLine(ikininKatıToplami);
+
+
+            // 1  den 60 a kadar giderken kaç tane sayı
+            // 7 ye tam olarak bölünür
+            //int sayac = 0;
+
+            //for(int i = 1;i<= 60; i++)
+            //{
+            //    if (i % 7 == 0)
+            //    {
+            //        sayac++;
+            //    }
+            //}
+            //Console.WriteLine(sayac);
+
+
+            //bakteri üreme senaryosu
+
+            //1-2-4-8-16-......
+
+            int bakteri = 1;
+
+            for (int i = 1; i <= 24; i++)
+
             {
-                case'+':
-                    sonuc= sayi1 + sayi2;
-                    Console.WriteLine("Toplam:" + sonuc);
-                    break;
-
-                case '-':
-                    sonuc= sayi1 - sayi2;
-                    Console.WriteLine("Fark :"+ sonuc);
-                    break;
-
-                case '*':
-                    sonuc = sayi1 * sayi2;
-                    Console.WriteLine("Çarpım :" + sonuc);
-                    break;
-                case '/':
-                    sonuc = sayi1 / sayi2;
-                    Console.WriteLine("Bölüm :" + sonuc);
-                    break;
-
-                default: Console.WriteLine("lütfen geçerli seçim yapınıız.");break;
+                bakteri *= 2;
+                Console.WriteLine(i + ".Saat sonunda :"+bakteri);
             }
 
 
             #endregion
-
 
             Console.Read();
 
