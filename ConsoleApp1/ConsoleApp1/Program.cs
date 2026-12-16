@@ -885,15 +885,126 @@ namespace ConsoleApp1
 
             //1-2-4-8-16-......
 
-            int bakteri = 1;
+            //int bakteri = 1;
 
-            for (int i = 1; i <= 24; i++)
+            //for (int i = 1; i <= 24; i++)
 
+            //{
+            //    bakteri *= 2;
+            //    Console.WriteLine(i + ".Saat sonunda :"+bakteri);
+            //}
+
+
+            #endregion
+
+
+            #region While Döngüsü
+
+            //while (şart)
+            //{
+            //    işlemler
+            //}
+
+
+            //int i = 1;
+
+            //while (i <= 10) {
+
+            //    Console.WriteLine("Merhaba Döngüler");
+
+            //    i++;
+
+            //}
+
+
+
+            //int i = 1;
+
+            //while (i <= 10)
+            //{
+            //    if(i % 3 == 0)
+            //    {
+            //        Console.WriteLine(i);
+            //    }
+
+
+            //    i++;
+
+            //}
+
+            // 1 den 30 a kadar olan ardışık sahyıların toplamı n.(n+1)/2
+            //int i = 1;
+
+            //int toplam = 0;
+
+            //while (i <= 30)
+            //{
+            //    toplam=toplam+i;
+
+            //    i++;
+
+            //}
+            //Console.WriteLine(toplam);
+
+
+
+
+            #endregion
+
+
+            #region örnek sorular
+
+            // Klavyeden girilen 3 basamaklısayının basamkaları toplamını hesaplayan kodu yazınız.
+
+            //Console.Write("3. basamaklı sayıyı girinizi: ");
+
+            //int sayi=  int.Parse(Console.ReadLine());
+
+            //int birler, onlar, yuzler;
+
+            //int toplam;
+
+            //birler = sayi % 10;
+
+            //onlar = (sayi % 100) / 10;
+
+            //yuzler = (sayi / 100);
+
+            //toplam = birler + onlar + yuzler;
+
+            //Console.WriteLine(toplam);
+
+
+
+            //Atm para çekme 
+
+            double bakiye = 5000;
+
+
+            Console.WriteLine("Atm sisteminie hoş geldiniz");
+            Console.WriteLine("Bakiyeniz: "+ bakiye+" TL");
+
+            Console.WriteLine("Çekmek istediğin tutar nedir= ");
+
+            double tutar = Convert.ToDouble(Console.ReadLine());
+
+
+            if(tutar <= 0)
             {
-                bakteri *= 2;
-                Console.WriteLine(i + ".Saat sonunda :"+bakteri);
+                Console.WriteLine("Geçersiz tutar");
             }
 
+            else if (tutar > bakiye)
+            {
+                Console.WriteLine("Yetersiz bakiye");
+            }
+            else
+            {
+                bakiye -= tutar;
+
+                Console.WriteLine("Para çekme işlemi gerçekleşti.");
+                Console.WriteLine("Kalan bakiyeniz "+bakiye+" TL");
+            }
 
             #endregion
 
